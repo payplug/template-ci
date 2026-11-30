@@ -51,6 +51,9 @@ on:
       upc-api-base-url:
         description: 'Unify API payment base url'
         required: true
+      scalapay-widget-url:
+        description: 'Scalapay widget loader URL injected into payplug-config.php'
+        required: true
 
 
 jobs:
